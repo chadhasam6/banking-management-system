@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">Banking Dashboard</h1>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Account Details</h3>
+
+        <label>Select Account</label><br>
+        <select id="accountSelect" onchange="switchAccount()"></select>
+
+        <p><b>Bank Name:</b> <span id="bankName"></span></p>
+        <p><b>Account No:</b> <span id="accNo"></span></p>
+        <p><b>IFSC:</b> MYBK0001234</p>
+    </div>
+
+    <div class="card balance-card">
+        <h3>Balance</h3>
+        <p>₹ <span id="balance">0</span></p>
+    </div>
+
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Deposit / Withdraw</h3>
+        <input type="number" id="amount" placeholder="Amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <div class="card">
+        <h3>NEFT / RTGS</h3>
+        <input type="number" id="transferAmt" placeholder="Amount">
+        <button onclick="neft()">NEFT</button>
+        <button onclick="rtgs()">RTGS</button>
+    </div>
+
+    <div class="card">
+        <h3>Internal Transfer</h3>
+
+        <label>From</label>
+        <select id="fromAccount"></select>
+
+        <label>To</label>
+        <select id="toAccount"></select>
+
+        <input type="number" id="internalAmt" placeholder="Amount">
+        <button onclick="internalTransfer()">Transfer</button>
+    </div>
+
+</div>
+
+<h2>Transaction History</h2>
+<ul id="history"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>

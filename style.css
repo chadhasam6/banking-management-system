@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    background: #eef2ff;
+    margin: 0;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.balance-card p {
+    font-size: 28px;
+    color: green;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 8px;
+}
+
+button {
+    padding: 8px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
